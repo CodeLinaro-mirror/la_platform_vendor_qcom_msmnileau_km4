@@ -15,3 +15,4 @@ KERNEL_MODULES_OUT := out/target/product/$(PRODUCT_DEVICE)/$(KERNEL_MODULES_INST
 # TARGET_SYSTEM_PROP := device/qcom/msmnile_au/system.prop device/qcom/msmnile_au_km4/system.prop
 
 TARGET_BOARD_DERIVATIVE_SUFFIX := _km4
+DEVICE_MANIFEST_FILE := device/qcom/msmnile_au_km4/manifest.xml
