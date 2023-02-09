@@ -16,6 +16,9 @@ KERNEL_MODULES_OUT := out/target/product/$(PRODUCT_DEVICE)/$(KERNEL_MODULES_INST
 
 TARGET_BOARD_DERIVATIVE_SUFFIX := _km4
 
+PRODUCT_PACKAGES += android.hardware.health@2.1-service \
+                    android.hardware.health@2.1-impl \
+
 TARGET_USES_KM40 := true
 DEVICE_MANIFEST_FILE := device/qcom/msmnile_au_km4/manifest.xml
 ifeq ($(ENABLE_AB), true)
