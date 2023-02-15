@@ -16,9 +16,6 @@ KERNEL_MODULES_OUT := out/target/product/$(PRODUCT_DEVICE)/$(KERNEL_MODULES_INST
 
 TARGET_BOARD_DERIVATIVE_SUFFIX := _km4
 
-PRODUCT_PACKAGES += android.hardware.health@2.1-service \
-                    android.hardware.health@2.1-impl \
-
 TARGET_USES_KM40 := true
 ENABLE_AB ?= true
 ifeq ($(ENABLE_AB), true)
