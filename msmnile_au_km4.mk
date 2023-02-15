@@ -20,7 +20,6 @@ PRODUCT_PACKAGES += android.hardware.health@2.1-service \
                     android.hardware.health@2.1-impl \
 
 TARGET_USES_KM40 := true
-DEVICE_MANIFEST_FILE := device/qcom/msmnile_au_km4/manifest.xml
 ENABLE_AB ?= true
 ifeq ($(ENABLE_AB), true)
 PRODUCT_COPY_FILES += device/qcom/msmnile_au_km4/fstab_AB_dynamic_partition_variant.qti:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.qcom
