@@ -4,6 +4,9 @@ include device/qcom/msmnile_au/BoardConfig.mk
 TARGET_ARCH := arm64
 TARGET_2ND_ARCH := arm
 
+#Recovery fstab for km4
+TARGET_RECOVERY_FSTAB := device/qcom/msmnile_au_km4/fstab.qcom
+
 #Overwrite required variables below this
 # Base product BoardConfigVendor.mk will already be included. So, use below to set new variables or to override old ones
 -include $(QCPATH)/common/msmnile_au_km4/BoardConfigVendor.mk
