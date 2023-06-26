@@ -6,6 +6,11 @@ PRODUCT_NAME := msmnile_au_km4
 PRODUCT_DEVICE := msmnile_au_km4
 PRODUCT_BRAND := qti
 PRODUCT_MODEL := msmnile_au_km4 for arm64
+
+TARGET_OUT_INTERMEDIATES := out/target/product/$(PRODUCT_NAME)/obj
+$(TARGET_OUT_INTERMEDIATES)/KERNEL_OBJ/usr:
+	mkdir -p $(TARGET_OUT_INTERMEDIATES)/KERNEL_OBJ/usr
+
 # Change Kernel modules install path
 KERNEL_MODULES_INSTALL := dlkm
 KERNEL_MODULES_OUT := out/target/product/$(PRODUCT_DEVICE)/$(KERNEL_MODULES_INSTALL)/lib/modules
